@@ -1,27 +1,226 @@
-# 💫 About Me:
-### 👤 About Me<br><br>* 🔭 **I’m currently working on** web applications using Python and Django.<br>* 👯 **I’m looking to collaborate on** open-source Python/Django projects and web development ideas.<br>* 🤝 **I’m looking for help with** advanced Django features, REST APIs, and database optimization.<br>* 🌱 **I’m currently learning** MSc. IT (1st Semester) concepts, backend architecture, and core Python concepts.<br>* 💬 **Ask me about** Python, Django web development, and backend basics.<br>* ⚡ **Fun fact** When I’m not debugging code, you’ll find me playing Chess or watching Cricket!
+<div align="center">
 
+  <!-- Capsule Render Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=220&section=header&text=Vijaybhai%20Gohil&fontSize=50&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1JUsCxjMLi/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vijiooo_07) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Vijiy-gohil) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@StoryByVIJIOO) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gohilvijay53949@gmail.com) 
+  <!-- Typing SVG Animation -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=9370DB&center=true&vCenter=true&width=600&lines=MSc.+IT+Student+%40+Gujarat+Vidyapith;Python+%26+Django+Backend+Developer;Building+Scalable+Web+Applications;Open+Source+%26+Chess+Enthusiast" alt="Typing SVG" />
+  </a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=GohilVijay07&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=GohilVijay07&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=GohilVijay07&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+  <br />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=GohilVijay07&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+  <!-- Academic & Location Badges -->
+  <img src="https://img.shields.io/badge/Degree-MSc._IT_(1st_Sem)-8A2BE2?style=flat-square&logo=academicons&logoColor=white" alt="Degree" />
+  <img src="https://img.shields.io/badge/University-Gujarat_Vidyapith-4B0082?style=flat-square&logo=google-classroom&logoColor=white" alt="University" />
+  <img src="https://img.shields.io/badge/Location-Bhavnagar%2C_India-6A0DAD?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+  <br/><br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=GohilVijay07&limit=5&theme=dark&combine_all_yearly_contributions=true)
+  <!-- Social Links & Action Buttons -->
+  <a href="https://linkedin.com/in/vijay-gohil">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:gohilvijay53949@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/GohilVijay07">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <br/><br/>
+
+  <!-- Profile Metrics Badges -->
+  <img src="https://komarev.com/ghpvc/?username=GohilVijay07&color=8a2be2&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/GohilVijay07?label=Followers&style=flat-square&color=4b0082" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/GohilVijay07?label=Stars&style=flat-square&color=6a0dad" alt="Stars" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=GohilVijay07&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👤 About Me
+
+I am a passionate **Software Engineering Student** currently pursuing my **MSc. IT at Gujarat Vidyapith**. With hands-on experience as a **Python (Django) Developer Intern** at **Unnati Informatics LLP**, I specialize in building backend architectures, web applications, and relational/NoSQL database systems.
+
+* 🎓 **Education:** Pursuing MSc. IT (1st Semester) at Gujarat Vidyapith, Ahmedabad.
+* 💻 **Engineering Focus:** Core Python, Django Framework, Full-Stack Web Development, and Database Management.
+* 🛠️ **Practical Experience:** End-to-end development life cycle, requirements analysis, technical documentation, QA testing, and backend REST APIs.
+* 🚀 **Product Engineering Mindset:** Focused on writing clean, scalable, maintainable, and secure production code.
+* 🤝 **Open To:** Collaborative open-source projects, Python/Django web developer roles, and hackathons.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Backend & Databases
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+</div>
+
+---
+
+## 🤖 Core Engineering Expertise
+
+| Domain | Proficiency | Details |
+| :--- | :--- | :--- |
+| **Backend Architecture** | Advanced Beginner | Monolithic Django Applications, ORM Queries, Custom Authentication |
+| **Database Management** | Intermediate | Schema Design with SQLite, MongoDB Document Integration |
+| **Frontend Integration** | Intermediate | Responsive HTML5, Custom CSS3, UI/UX Layouts |
+| **Software Life Cycle** | Professional | Requirement Analysis, Technical Documentation, QA & Testing |
+
+---
+
+## 📂 Featured Projects
+
+<details>
+<summary><b>🚀 e_socity — Society Management System</b></summary>
+
+<br/>
+
+A comprehensive web application engineered to digitize administrative operations, member tracking, and resource management within residential societies.
+
+| Attribute | Details |
+| :--- | :--- |
+| **Tech Stack** | Python, Django, HTML5, CSS3, SQLite, MongoDB |
+| **Scale** | Multi-user Role Management (Admin, Resident, Maintenance Staff) |
+| **Performance** | Optimized Django ORM Database Queries for fast lookup |
+| **Security** | Role-based Access Control (RBAC) & CSRF Web Protection |
+| **Impact** | Automates manual society record-keeping and notice broadcasts |
+| **Repository** | [GohilVijay07/e_socity](https://github.com/GohilVijay07/e_socity) |
+
+**Key Features:**
+* Automated user authentication and resident management modules.
+* Clean dashboard UI for managing notices, maintenance bills, and complaints.
+* Dual database integration using SQLite for relational entities and MongoDB for unstructured logs.
+
+</details>
+
+---
+
+## 💼 Experience
+
+### **Python (Django) Developer Intern** | *Unnati Informatics LLP*
+`Jan 2026 – Apr 2026`
+
+* **Requirement Analysis & Documentation:** Conducted system design planning, SRS documentation, and project flow analysis.
+* **Backend Development:** Built dynamic web backend components utilizing Python and Django framework.
+* **Testing & Quality Assurance:** Executed unit testing, bug fixing, and performance adjustments for client deliverables.
+* **Tech Stack:** `Python` `Django` `HTML/CSS` `Testing & QA` `Technical Documentation`
+
+---
+
+## 🏆 Achievements & Certifications
+
+<div align="center">
+
+| Recognition | Issuing Authority | Details |
+| :--- | :--- | :--- |
+| **Python (Django) Internship Completion** | Unnati Informatics LLP | Completed 4-month professional internship covering end-to-end SDLC |
+
+<br/>
+
+<img src="https://img.shields.io/badge/Certified-Python_(Django)_Developer-8A2BE2?style=for-the-badge&logo=python&logoColor=white" alt="Python Certification" />
+
+</div>
+
+---
+
+## ⚡ Coding & Strategic Platforms
+
+<div align="center">
+
+<a href="https://github.com/GohilVijay07">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/vijay-gohil">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=GohilVijay07&show_icons=true&theme=synthwave&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GohilVijay07&layout=compact&theme=synthwave&hide_border=true" width="48%" alt="Top Languages" />
+
+  <br/><br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GohilVijay07&theme=synthwave&hide_border=true" width="97%" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+  <img src="https://github-profile-trophy.vercel.app/?username=GohilVijay07&theme=synthwave&column=6&margin-w=15&margin-h=15" width="100%" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GohilVijay07&theme=react-dark&hide_border=true" width="100%" alt="Activity Graph" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GohilVijay07/GohilVijay07/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GohilVijay07/GohilVijay07/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GohilVijay07/GohilVijay07/output/github-contribution-grid-snake.svg">
+  </picture>
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+```yaml
+learning:
+  degree: "MSc. IT (1st Semester)"
+  institution: "Gujarat Vidyapith"
+  topics: ["Advanced Django ORM", "REST API Development", "System Architecture"]
+building:
+  project: "e_socity (Society Management System)"
+  stack: ["Python", "Django", "SQLite", "MongoDB"]
+exploring:
+  interests: ["Scalable Web Services", "Open Source Python Ecosystem"]
+hobbies:
+  sports: "Cricket"
+  strategy: "Chess"
+open_to:
+  - "Software Engineering Internships"
+  - "Python Backend Opportunities"
+  - "Open Source Collaborations"
