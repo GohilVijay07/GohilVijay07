@@ -21,11 +21,17 @@
   <a href="https://linkedin.com/in/vijay-gohil">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://www.instagram.com/vijiooo__07">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://youtube.com/@storybyvijioo">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.facebook.com/share/1JUsCxjMLi/">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
   <a href="mailto:gohilvijay53949@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/GohilVijay07">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 
   <br/><br/>
@@ -141,7 +147,7 @@ A comprehensive web application engineered to digitize administrative operations
 
 ---
 
-## ⚡ Coding & Strategic Platforms
+## ⚡ Coding & Social Platforms
 
 <div align="center">
 
@@ -150,6 +156,15 @@ A comprehensive web application engineered to digitize administrative operations
 </a>
 <a href="https://www.linkedin.com/in/vijay-gohil">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/vijiooo__07">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://youtube.com/@storybyvijioo">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>
+<a href="https://www.facebook.com/share/1JUsCxjMLi/">
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
 </a>
 
 </div>
@@ -162,10 +177,6 @@ A comprehensive web application engineered to digitize administrative operations
 
   <img src="https://github-readme-stats.vercel.app/api?username=GohilVijay07&show_icons=true&theme=synthwave&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GohilVijay07&layout=compact&theme=synthwave&hide_border=true" width="48%" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GohilVijay07&theme=synthwave&hide_border=true" width="97%" alt="GitHub Streak" />
 
 </div>
 
@@ -195,11 +206,7 @@ A comprehensive web application engineered to digitize administrative operations
 
 <div align="center">
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GohilVijay07/GohilVijay07/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GohilVijay07/GohilVijay07/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GohilVijay07/GohilVijay07/output/github-contribution-grid-snake.svg">
-  </picture>
+  <img src="https://snk.vercel.app/GohilVijay07/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
 </div>
 
@@ -207,20 +214,44 @@ A comprehensive web application engineered to digitize administrative operations
 
 ## 🎯 Current Focus
 
-```yaml
-learning:
-  degree: "MSc. IT (1st Semester)"
-  institution: "Gujarat Vidyapith"
-  topics: ["Advanced Django ORM", "REST API Development", "System Architecture"]
-building:
-  project: "e_socity (Society Management System)"
-  stack: ["Python", "Django", "SQLite", "MongoDB"]
-exploring:
-  interests: ["Scalable Web Services", "Open Source Python Ecosystem"]
-hobbies:
-  sports: "Cricket"
-  strategy: "Chess"
-open_to:
-  - "Software Engineering Internships"
-  - "Python Backend Opportunities"
-  - "Open Source Collaborations"
+* 📖 **Learning:** MSc. IT (1st Semester) at Gujarat Vidyapith — Advanced Django ORM, REST APIs, System Architecture.
+* 🛠️ **Building:** `e_socity` (Society Management System using Python, Django, SQLite, MongoDB).
+* 🌐 **Exploring:** Scalable web services and Open Source Python tools.
+* ♟️ **Hobbies:** Playing Chess & Watching Cricket.
+* 🤝 **Open To:** Software Engineering Internships, Python Backend Roles, and Open Source Collaborations.
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+  <a href="mailto:gohilvijay53949@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-gohilvijay53949%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/vijay-gohil">
+    <img src="https://img.shields.io/badge/LinkedIn-Vijay_Gohil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/vijiooo__07">
+    <img src="https://img.shields.io/badge/Instagram-vijiooo__07-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://youtube.com/@storybyvijioo">
+    <img src="https://img.shields.io/badge/YouTube-Story_By_Vijioo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.facebook.com/share/1JUsCxjMLi/">
+    <img src="https://img.shields.io/badge/Facebook-Vijay_Gohil-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+
+</div>
+
+---
+
+<div align="center">
+
+  *"Consistency and continuous learning are the foundations of building impactful software."*
+
+  <br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" width="100%" alt="Footer Banner" />
+
+</div>
