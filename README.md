@@ -1,11 +1,9 @@
 <div align="center">
 
   <!-- Capsule Render Banner -->
-
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=220&section=header&text=Vijaybhai%20Gohil&fontSize=50&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
 
   <!-- Typing SVG Animation -->
-
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=9370DB&center=true&vCenter=true&width=600&lines=MSc.+IT+Student+%40+Gujarat+Vidyapith;Python+%26+Django+Backend+Developer;Building+Scalable+Web+Applications;Open+Source+%26+Chess+Enthusiast" alt="Typing SVG" />
   </a>
@@ -13,15 +11,13 @@
   <br />
 
   <!-- Academic & Location Badges -->
-
   <img src="https://img.shields.io/badge/Degree-MSc._IT_(1st_Sem)-8A2BE2?style=flat-square&logo=academicons&logoColor=white" alt="Degree" />
   <img src="https://img.shields.io/badge/University-Gujarat_Vidyapith-4B0082?style=flat-square&logo=google-classroom&logoColor=white" alt="University" />
   <img src="https://img.shields.io/badge/Location-Bhavnagar%2C_India-6A0DAD?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
 
-<br/><br/>
+  <br/><br/>
 
   <!-- Social Links & Action Buttons -->
-
   <a href="https://linkedin.com/in/vijay-gohil">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -38,81 +34,65 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
-<br/><br/>
+  <br/><br/>
 
   <!-- Profile Metrics Badges -->
-
   <img src="https://komarev.com/ghpvc/?username=GohilVijay07&color=8a2be2&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/GohilVijay07?label=Followers&style=flat-square&color=4b0082" alt="Followers" />
   <img src="https://img.shields.io/github/stars/GohilVijay07?label=Stars&style=flat-square&color=6a0dad" alt="Stars" />
 
 </div>
 
-👤 About Me
+---
 
-I am a passionate Software Engineering Student currently pursuing my MSc. IT at Gujarat Vidyapith. With hands-on experience as a Python (Django) Developer Intern at Unnati Informatics LLP, I specialize in building backend architectures, web applications, and relational/NoSQL database systems.
+## 👤 About Me
 
-🎓 Education: Pursuing MSc. IT (1st Semester) at Gujarat Vidyapith, Ahmedabad.
+I am a passionate **Software Engineering Student** currently pursuing my **MSc. IT at Gujarat Vidyapith**. With hands-on experience as a **Python (Django) Developer Intern** at **Unnati Informatics LLP**, I specialize in building backend architectures, web applications, and relational/NoSQL database systems.
 
-💻 Engineering Focus: Core Python, Django Framework, Full-Stack Web Development, and Database Management.
+* 🎓 **Education:** Pursuing MSc. IT (1st Semester) at Gujarat Vidyapith, Ahmedabad.
+* 💻 **Engineering Focus:** Core Python, Django Framework, Full-Stack Web Development, and Database Management.
+* 🛠️ **Practical Experience:** End-to-end development life cycle, requirements analysis, technical documentation, QA testing, and backend REST APIs.
+* 🚀 **Product Engineering Mindset:** Focused on writing clean, scalable, maintainable, and secure production code.
+* 🤝 **Open To:** Collaborative open-source projects, Python/Django web developer roles, and hackathons.
 
-🛠️ Practical Experience: End-to-end development life cycle, requirements analysis, technical documentation, QA testing, and backend REST APIs.
+---
 
-🚀 Product Engineering Mindset: Focused on writing clean, scalable, maintainable, and secure production code.
-
-🤝 Open To: Collaborative open-source projects, Python/Django web developer roles, and hackathons.
-
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-Languages
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+### Backend & Databases
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-
-Backend & Databases
-
-
-
-Tools & Platforms
-
-
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
 
-🤖 Core Engineering Expertise
+---
 
-Domain
+## 🤖 Core Engineering Expertise
 
-Proficiency
+| Domain | Proficiency | Details |
+| :--- | :--- | :--- |
+| **Backend Architecture** | Advanced Beginner | Monolithic Django Applications, ORM Queries, Custom Authentication |
+| **Database Management** | Intermediate | Schema Design with SQLite, MongoDB Document Integration |
+| **Frontend Integration** | Intermediate | Responsive HTML5, Custom CSS3, UI/UX Layouts |
+| **Software Life Cycle** | Professional | Requirement Analysis, Technical Documentation, QA & Testing |
 
-Details
+---
 
-Backend Architecture
-
-Advanced Beginner
-
-Monolithic Django Applications, ORM Queries, Custom Authentication
-
-Database Management
-
-Intermediate
-
-Schema Design with SQLite, MongoDB Document Integration
-
-Frontend Integration
-
-Intermediate
-
-Responsive HTML5, Custom CSS3, UI/UX Layouts
-
-Software Life Cycle
-
-Professional
-
-Requirement Analysis, Technical Documentation, QA & Testing
-
-📂 Featured Projects
+## 📂 Featured Projects
 
 <details>
 <summary><b>🚀 e_socity — Society Management System</b></summary>
@@ -121,73 +101,43 @@ Requirement Analysis, Technical Documentation, QA & Testing
 
 A comprehensive web application engineered to digitize administrative operations, member tracking, and resource management within residential societies.
 
-Attribute
+| Attribute | Details |
+| :--- | :--- |
+| **Tech Stack** | Python, Django, HTML5, CSS3, SQLite, MongoDB |
+| **Scale** | Multi-user Role Management (Admin, Resident, Maintenance Staff) |
+| **Performance** | Optimized Django ORM Database Queries for fast lookup |
+| **Security** | Role-based Access Control (RBAC) & CSRF Web Protection |
+| **Impact** | Automates manual society record-keeping and notice broadcasts |
+| **Repository** | [GohilVijay07/e_socity](https://github.com/GohilVijay07/e_socity) |
 
-Details
-
-Tech Stack
-
-Python, Django, HTML5, CSS3, SQLite, MongoDB
-
-Scale
-
-Multi-user Role Management (Admin, Resident, Maintenance Staff)
-
-Performance
-
-Optimized Django ORM Database Queries for fast lookup
-
-Security
-
-Role-based Access Control (RBAC) & CSRF Web Protection
-
-Impact
-
-Automates manual society record-keeping and notice broadcasts
-
-Repository
-
-GohilVijay07/e_socity
-
-Key Features:
-
-Automated user authentication and resident management modules.
-
-Clean dashboard UI for managing notices, maintenance bills, and complaints.
-
-Dual database integration using SQLite for relational entities and MongoDB for unstructured logs.
+**Key Features:**
+* Automated user authentication and resident management modules.
+* Clean dashboard UI for managing notices, maintenance bills, and complaints.
+* Dual database integration using SQLite for relational entities and MongoDB for unstructured logs.
 
 </details>
 
-💼 Experience
+---
 
-Python (Django) Developer Intern | Unnati Informatics LLP
+## 💼 Experience
 
-Jan 2026 – Apr 2026
+### **Python (Django) Developer Intern** | *Unnati Informatics LLP*
+`Jan 2026 – Apr 2026`
 
-Requirement Analysis & Documentation: Conducted system design planning, SRS documentation, and project flow analysis.
+* **Requirement Analysis & Documentation:** Conducted system design planning, SRS documentation, and project flow analysis.
+* **Backend Development:** Built dynamic web backend components utilizing Python and Django framework.
+* **Testing & Quality Assurance:** Executed unit testing, bug fixing, and performance adjustments for client deliverables.
+* **Tech Stack:** `Python` `Django` `HTML/CSS` `Testing & QA` `Technical Documentation`
 
-Backend Development: Built dynamic web backend components utilizing Python and Django framework.
+---
 
-Testing & Quality Assurance: Executed unit testing, bug fixing, and performance adjustments for client deliverables.
-
-Tech Stack: Python Django HTML/CSS Testing & QA Technical Documentation
-
-🏆 Achievements & Certifications
+## 🏆 Achievements & Certifications
 
 <div align="center">
 
-Recognition
-
-Issuing Authority
-
-Details
-
-Python (Django) Internship Completion
-
-Unnati Informatics LLP
-
-Completed 4-month professional internship covering end-to-end SDLC
+| Recognition | Issuing Authority | Details |
+| :--- | :--- | :--- |
+| **Python (Django) Internship Completion** | Unnati Informatics LLP | Completed 4-month professional internship covering end-to-end SDLC |
 
 <br/>
 
@@ -195,7 +145,9 @@ Completed 4-month professional internship covering end-to-end SDLC
 
 </div>
 
-⚡ Coding & Social Platforms
+---
+
+## ⚡ Coding & Social Platforms
 
 <div align="center">
 
@@ -217,7 +169,9 @@ Completed 4-month professional internship covering end-to-end SDLC
 
 </div>
 
-📊 GitHub Analytics
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -226,7 +180,9 @@ Completed 4-month professional internship covering end-to-end SDLC
 
 </div>
 
-🏆 GitHub Trophies
+---
+
+## 🏆 GitHub Trophies
 
 <div align="center">
 
@@ -234,7 +190,9 @@ Completed 4-month professional internship covering end-to-end SDLC
 
 </div>
 
-📈 Contribution Activity
+---
+
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -242,7 +200,9 @@ Completed 4-month professional internship covering end-to-end SDLC
 
 </div>
 
-🐍 Contribution Snake
+---
+
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -250,19 +210,19 @@ Completed 4-month professional internship covering end-to-end SDLC
 
 </div>
 
-🎯 Current Focus
+---
 
-📖 Learning: MSc. IT (1st Semester) at Gujarat Vidyapith — Advanced Django ORM, REST APIs, System Architecture.
+## 🎯 Current Focus
 
-🛠️ Building: e_socity (Society Management System using Python, Django, SQLite, MongoDB).
+* 📖 **Learning:** MSc. IT (1st Semester) at Gujarat Vidyapith — Advanced Django ORM, REST APIs, System Architecture.
+* 🛠️ **Building:** `e_socity` (Society Management System using Python, Django, SQLite, MongoDB).
+* 🌐 **Exploring:** Scalable web services and Open Source Python tools.
+* ♟️ **Hobbies:** Playing Chess & Watching Cricket.
+* 🤝 **Open To:** Software Engineering Internships, Python Backend Roles, and Open Source Collaborations.
 
-🌐 Exploring: Scalable web services and Open Source Python tools.
+---
 
-♟️ Hobbies: Playing Chess & Watching Cricket.
-
-🤝 Open To: Software Engineering Internships, Python Backend Roles, and Open Source Collaborations.
-
-📬 Connect With Me
+## 📬 Connect With Me
 
 <div align="center">
 
@@ -284,9 +244,11 @@ Completed 4-month professional internship covering end-to-end SDLC
 
 </div>
 
+---
+
 <div align="center">
 
-"Consistency and continuous learning are the foundations of building impactful software."
+  *"Consistency and continuous learning are the foundations of building impactful software."*
 
   <br/>
 
