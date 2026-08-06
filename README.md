@@ -145,38 +145,12 @@ A comprehensive web application engineered to digitize administrative operations
 
 </div>
 
----
-
-## ⚡ Coding & Social Platforms
-
-<div align="center">
-
-<a href="https://github.com/GohilVijay07">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/vijay-gohil">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://www.instagram.com/vijiooo__07">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://youtube.com/@storybyvijioo">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-</a>
-<a href="https://www.facebook.com/share/1JUsCxjMLi/">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-</a>
-
-</div>
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=GohilVijay07&show_icons=true&theme=synthwave&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GohilVijay07&layout=compact&theme=synthwave&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=GohilVijay07&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GohilVijay07&layout=compact&theme=radical&hide_border=true" width="48%" alt="Top Languages" />
 
 </div>
 
@@ -186,7 +160,7 @@ A comprehensive web application engineered to digitize administrative operations
 
 <div align="center">
 
-  <img src="https://github-profile-trophy.vercel.app/?username=GohilVijay07&theme=synthwave&column=6&margin-w=15&margin-h=15" width="100%" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=GohilVijay07&theme=radical&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
 
 </div>
 
@@ -206,7 +180,11 @@ A comprehensive web application engineered to digitize administrative operations
 
 <div align="center">
 
-  <img src="https://snk.vercel.app/GohilVijay07/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+  </picture>
 
 </div>
 
