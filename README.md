@@ -149,8 +149,9 @@ A comprehensive web application engineered to digitize administrative operations
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=GohilVijay07&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GohilVijay07&layout=compact&theme=radical&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Focus-Python%20%7C%20Django-8A2BE2?style=for-the-badge" alt="Focus Python Django" />
+  <img src="https://img.shields.io/badge/Database-SQLite%20%7C%20MongoDB-6A0DAD?style=for-the-badge" alt="Database Stack" />
+  <img src="https://img.shields.io/badge/Build-Backend%20%2B%20APIs-4B0082?style=for-the-badge" alt="Build Focus" />
 
 </div>
 
@@ -160,7 +161,9 @@ A comprehensive web application engineered to digitize administrative operations
 
 <div align="center">
 
-  <img src="https://github-profile-trophy.vercel.app/?username=GohilVijay07&theme=radical&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/Python-Developer-8A2BE2?style=for-the-badge&logo=python&logoColor=white" alt="Python Developer" />
+  <img src="https://img.shields.io/badge/Django-Builder-4B0082?style=for-the-badge&logo=django&logoColor=white" alt="Django Builder" />
+  <img src="https://img.shields.io/badge/Open%20Source-Collaborator-6A0DAD?style=for-the-badge&logo=github&logoColor=white" alt="Open Source Collaborator" />
 
 </div>
 
