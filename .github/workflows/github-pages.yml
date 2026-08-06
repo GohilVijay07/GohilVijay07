@@ -1,0 +1,61 @@
+name: GitHub Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prepare site content
+        run: |
+          mkdir -p site
+          cat > site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="utf-8" />
+              <meta name="viewport" content="width=device-width, initial-scale=1" />
+              <title>Vijay Gohil Profile Assets</title>
+              <style>
+                body { margin: 0; font-family: Arial, sans-serif; background: #050816; color: #f8fafc; }
+                .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+                .card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 24px; padding: 24px; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+                a { color: #c084fc; }
+                img { max-width: 100%; height: auto; display: block; border-radius: 18px; }
+              </style>
+            </head>
+            <body>
+              <div class="wrap">
+                <div class="card">
+                  <h1>Vijay Gohil</h1>
+                  <p>Profile assets and generated widgets for the GitHub README.</p>
+                  <img src="banner.svg" alt="Banner" />
+                  <p><a href="../README.md">Back to README</a></p>
+                </div>
+              </div>
+            </body>
+          </html>
+          HTML
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4
