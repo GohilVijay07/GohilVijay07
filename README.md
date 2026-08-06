@@ -96,11 +96,10 @@ You can also add YouTube and Spotify embeds if you want those widgets later.
 ## ⚙️ GitHub Actions
 
 * Snake contribution grid generation.
-* GitHub metrics refresh.
 * Profile summary card generation.
 * Automatic README refresh.
 * GitHub Pages publishing for generated assets.
-* Required secrets: `METRICS_TOKEN` for metrics and `SUMMARY_GITHUB_TOKEN` for profile summary cards.
+* Required secret: `SUMMARY_GITHUB_TOKEN` for profile summary cards.
 * The README refresh workflow uses the built-in `GITHUB_TOKEN` with write permissions.
 
 ---
