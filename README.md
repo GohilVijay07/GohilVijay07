@@ -13,7 +13,7 @@
   <!-- Academic & Location Badges -->
   <img src="https://img.shields.io/badge/Degree-MSc._IT_(1st_Sem)-8A2BE2?style=flat-square&logo=academicons&logoColor=white" alt="Degree" />
   <img src="https://img.shields.io/badge/University-Gujarat_Vidyapith-4B0082?style=flat-square&logo=google-classroom&logoColor=white" alt="University" />
-  <img src="https://img.shields.io/badge/Location-Bhavnagar%2C_India-6A0DAD?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Location-Ahmedabad%2C_India-6A0DAD?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
 
   <br/><br/>
 
