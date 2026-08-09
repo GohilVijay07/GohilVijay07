@@ -47,7 +47,7 @@
 
 ## 👤 About Me
 
-I am a passionate **Software Engineering Student** currently pursuing my **MSc. IT at Gujarat Vidyapith**. With hands-on experience as a **Python (Django) Developer Intern** at **Unnati Informatics LLP**, I specialize in building backend architectures, web applications, and relational/NoSQL database systems.
+I am a passionate **Software Engineering Student** currently pursuing my **MSc. IT at Gujarat Vidyapith Ahmedabad**. With hands-on experience as a **Python (Django) Developer Intern** at **Unnati Informatics LLP**, I specialize in building backend architectures, web applications, and relational/NoSQL database systems.
 
 * 🎓 **Education:** Pursuing MSc. IT (1st Semester) at Gujarat Vidyapith, Ahmedabad.
 * 💻 **Engineering Focus:** Core Python, Django Framework, Full-Stack Web Development, and Database Management.
