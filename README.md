@@ -216,9 +216,6 @@ A comprehensive web application engineered to digitize administrative operations
   <a href="https://www.instagram.com/vijiooo__07">
     <img src="https://img.shields.io/badge/Instagram-vijiooo__07-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://youtube.com/@storybyvijioo">
-    <img src="https://img.shields.io/badge/YouTube-Story_By_Vijioo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
   <a href="https://www.facebook.com/share/1JUsCxjMLi/">
     <img src="https://img.shields.io/badge/Facebook-Vijay_Gohil-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
